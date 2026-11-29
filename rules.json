@@ -1,0 +1,26 @@
+[
+  {
+    "rule_id": "cpu_spike_sustained",
+    "source": "api-node-1",
+    "metric": "cpu_pct",
+    "operator": ">",
+    "threshold": 80.0,
+    "window_size": 2,
+    "confirmations": 2,
+    "cooldown_sec": 60.0,
+    "severity": "critical",
+    "action": "console"
+  },
+  {
+    "rule_id": "latency_degradation",
+    "source": "api-node-1",
+    "metric": "latency_ms",
+    "operator": ">=",
+    "threshold": 250.0,
+    "window_size": 1,
+    "confirmations": 1,
+    "cooldown_sec": 30.0,
+    "severity": "warning",
+    "action": "console"
+  }
+]
